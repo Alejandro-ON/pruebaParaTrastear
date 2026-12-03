@@ -317,7 +317,7 @@ def run_gui():
 #  ENTRADA
 # ============================================================
 def main():
-    p = argparse.ArgumentParser(description="Autoclicker rápido")
+    p = argparse.ArgumentParser(description="Autoclicker rápido v1")
     p.add_argument("--nogui", action="store_true", help="modo consola")
     p.add_argument("--cps", type=float, default=20,
                    help="clicks por segundo (0 = velocidad máxima)")
